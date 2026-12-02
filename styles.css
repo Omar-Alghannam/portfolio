@@ -39,6 +39,7 @@ body {
   font-family: var(--font);
   font-size: 16px;
   line-height: 1.65;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -265,7 +266,7 @@ code { font-family: var(--mono); font-size: 0.88em; color: var(--text); backgrou
 .metrics { margin: 28px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .metrics div { padding: 16px 14px 16px 0; }
 .metrics div + div { padding-left: 16px; border-left: 1px solid var(--line); }
-.metrics dt { font-family: var(--mono); font-size: 11px; color: var(--dim); letter-spacing: .05em; text-transform: uppercase; }
+.metrics dt { font-family: var(--mono); font-size: 12px; color: var(--dim); letter-spacing: .05em; text-transform: uppercase; }
 .metrics dd { margin: 4px 0 2px; color: var(--text); font-size: 26px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.1; }
 .metrics span { font-size: 12.5px; color: var(--dim); line-height: 1.4; display: block; }
 
@@ -304,7 +305,7 @@ code { font-family: var(--mono); font-size: 0.88em; color: var(--text); backgrou
 .media-tabs button[aria-selected="true"] { color: var(--text); background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--line-2); }
 .media-path { font-family: var(--mono); font-size: 11.5px; color: var(--dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-.media-stage { display: grid; }
+.media-stage { display: grid; grid-template-columns: minmax(0, 1fr); }
 .media-pane { grid-area: 1 / 1; padding: 28px; visibility: hidden; opacity: 0; transition: opacity .35s var(--ease); display: flex; align-items: center; justify-content: center; }
 .media-pane.is-active { visibility: visible; opacity: 1; }
 
@@ -334,7 +335,7 @@ code { font-family: var(--mono); font-size: 0.88em; color: var(--text); backgrou
 }
 .flow-loop-label {
   position: absolute; right: 12px; bottom: 8px;
-  font-family: var(--mono); font-size: 11px; color: var(--accent);
+  font-family: var(--mono); font-size: 12px; color: var(--accent);
   display: inline-flex; align-items: center; gap: 6px;
 }
 .flow-loop-label::before { content: "↺"; font-size: 13px; }
@@ -474,14 +475,22 @@ code { font-family: var(--mono); font-size: 0.88em; color: var(--text); backgrou
 /* =========================================================
    Responsive
    ========================================================= */
+.hero-grid > *,
+.case > *,
+.minis > *,
+.skills > *,
+.edu > *,
+.job > *,
+.media-stage > *,
+.flow-split > * { min-width: 0; }
+
 @media (max-width: 1024px) {
-  .hero-grid { grid-template-columns: 1fr; gap: 48px; }
-  .hero-grid { gap: 36px; }
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .hero-portrait { order: -1; min-height: 0; padding: 0 0 22px; justify-items: start; }
   .hero-portrait #hero-graph { display: none; }
   .portrait-ring { width: min(260px, 66vw); }
   .portrait-tag { display: none; }
-  .case { grid-template-columns: 1fr; gap: 36px; }
+  .case { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .case:nth-of-type(even) .case-text { order: 1; }
   .case:nth-of-type(even) .media { order: 2; }
   .media { position: relative; top: 0; }
@@ -495,7 +504,7 @@ code { font-family: var(--mono); font-size: 0.88em; color: var(--text); backgrou
   .brand-name { display: none; }
   .nav-links {
     position: absolute; top: 68px; left: 0; right: 0; flex-direction: column; align-items: flex-start; gap: 0;
-    padding: 8px 20px 20px; background: rgba(7, 8, 10, .96); border-bottom: 1px solid var(--line);
+    padding: 8px 20px 20px; background: var(--bg); border-bottom: 1px solid var(--line);
     backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
     opacity: 0; visibility: hidden; transform: translateY(-6px); transition: opacity .25s, transform .25s var(--ease), visibility .25s;
   }
@@ -522,9 +531,9 @@ code { font-family: var(--mono); font-size: 0.88em; color: var(--text); backgrou
   .metrics div + div { padding-left: 10px; }
   .media-pane { padding: 18px; }
   .media-path { display: none; }
-  .flow-node { padding: 8px 11px; }
+  .flow-node { padding: 8px 11px; flex-wrap: wrap; row-gap: 2px; }
   .flow-node b { font-size: 13px; }
-  .flow-node span { font-size: 11px; }
+  .flow-node span { font-size: 12px; text-align: left; }
   .portrait-tag { bottom: 0; }
   .minis { grid-template-columns: 1fr; }
   .job { grid-template-columns: 1fr; gap: 12px; padding: 28px 0; }
@@ -532,4 +541,26 @@ code { font-family: var(--mono); font-size: 0.88em; color: var(--text); backgrou
   .skill { padding: 22px 20px 24px; }
   .edu { grid-template-columns: 1fr; gap: 24px; padding: 24px; }
   .footer-inner { flex-direction: column; gap: 6px; }
+}
+
+@media (pointer: coarse) {
+  .brand { min-height: 44px; min-width: 44px; }
+  .link-arrow { padding: 12px 0 8px; }
+  .media-tabs button { padding: 11px 14px; }
+  .gallery-nav button,
+  .icon-link,
+  .nav-toggle { width: 44px; height: 44px; }
+}
+
+@media (max-width: 1024px) and (orientation: landscape) and (max-height: 540px) {
+  .hero { padding-top: 92px; }
+  .hero-grid { gap: 20px; }
+  .portrait-ring { width: 150px; }
+  .hero-portrait { padding-bottom: 0; }
+}
+
+@media (min-width: 1800px) {
+  :root { --wrap: 1320px; }
+  body { font-size: 17px; }
+  .portrait-ring { width: 460px; }
 }
