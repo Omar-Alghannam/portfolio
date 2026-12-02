@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Omar Alghannam — AI &amp; Data Engineer</title>
+  <meta name="description" content="Omar Alghannam — AI & Data Engineer building agentic RAG systems, fine-tuned LLMs, and the data pipelines and APIs that run them in production." />
+  <meta name="author" content="Omar Alghannam" />
+  <meta name="theme-color" content="#07080a" />
+  <meta property="og:title" content="Omar Alghannam — AI & Data Engineer" />
+  <meta property="og:description" content="Agentic RAG, LLM fine-tuning, data engineering and backend systems." />
+  <meta property="og:image" content="assets/img/rag-1.webp" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307080a'/%3E%3Ctext x='16' y='21' font-family='Arial' font-size='13' font-weight='700' fill='%237b8cff' text-anchor='middle'%3EOA%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand" aria-label="Omar Alghannam — home">
+        <span class="brand-mark">OA</span>
+        <span class="brand-name">Omar Alghannam</span>
+      </a>
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#contact">Contact</a>
+        <a href="Omar_Alghannam_CV.pdf" target="_blank" rel="noopener" class="nav-cv">Résumé</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="dot-live"></span>Open to AI / ML engineering roles</p>
+          <h1 class="reveal">Omar Alghannam</h1>
+          <p class="hero-role reveal">AI &amp; Data Engineer</p>
+          <p class="hero-lede reveal">
+            I build agentic RAG systems, fine-tune and optimize LLMs, and engineer the data pipelines and APIs
+            that put them into production — with evaluation designed in from the start, not bolted on at the end.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#work" class="btn btn-primary">View projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Contact me</a>
+            <span class="hero-social">
+              <a href="https://www.linkedin.com/in/omar-amr-56270232a" target="_blank" rel="noopener" aria-label="LinkedIn" class="icon-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              </a>
+              <a href="https://github.com/Omar-Alghannam" target="_blank" rel="noopener" aria-label="GitHub" class="icon-link">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+              </a>
+            </span>
+          </div>
+        </div>
+
+        <figure class="hero-portrait reveal">
+          <svg id="hero-graph" viewBox="0 0 520 380" aria-hidden="true"></svg>
+          <div class="portrait-ring">
+            <img src="assets/img/omar-lg.webp" alt="Omar Alghannam" width="720" height="720" fetchpriority="high" />
+          </div>
+          <figcaption class="portrait-tag"><span class="dot-live"></span>Giza, Egypt · working remotely</figcaption>
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <ul class="creds reveal" aria-label="Experience highlights">
+          <li><span>AI/ML Intern</span>e&amp; Egypt</li>
+          <li><span>Data Engineering</span>Microsoft · DEPI</li>
+          <li><span>LLM Fine-Tuning</span>Freelance · Upwork</li>
+          <li><span>B.Sc. Data Science &amp; AI</span>Zewail City</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED WORK ============ -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">01 — Selected work</p>
+          <h2>Systems I've engineered</h2>
+          <p class="section-sub">Four projects that cover the full path: data in, models trained and evaluated, services deployed.</p>
+        </header>
+
+        <!-- ===== A. Agentic RAG ===== -->
+        <article class="case reveal" id="case-rag">
+          <div class="case-text">
+            <div class="case-meta"><span class="case-no">A</span><span>e&amp; Egypt</span><span>2026</span><span>Agentic RAG · Evaluation</span></div>
+            <h3>Bilingual Agentic RAG System</h3>
+            <p class="case-problem">Telecom support content spans Arabic and English, and a single-pass RAG chain answers just as confidently when retrieval misses. For customer-facing support, a wrong answer stated fluently is worse than no answer.</p>
+            <p class="case-overview">A LangGraph state machine that expands and routes each query, retrieves and reranks evidence, generates on Azure OpenAI, then validates the answer against its sources — retrying automatically before anything reaches the user. Served through FastAPI, a web UI and an MCP server.</p>
+
+            <dl class="metrics">
+              <div><dt>Pass rate</dt><dd>92%</dd><span>50-case ground-truth suite</span></div>
+              <div><dt>RAGAS</dt><dd>0.88</dd><span>faithfulness · relevancy</span></div>
+              <div><dt>Graph</dt><dd>7</dd><span>self-correcting nodes</span></div>
+            </dl>
+
+            <h4>Key engineering decisions</h4>
+            <ul class="decisions">
+              <li><b>Two-stage retrieval.</b> Dense recall over ChromaDB, then a cross-encoder reranks the shortlist — precision of a reranker without paying for it across the whole corpus.</li>
+              <li><b>Validation is a node, not a hope.</b> Answers that fail the grounding check are routed back for another retrieval pass instead of being returned.</li>
+              <li><b>Evaluation as a test suite.</b> RAGAS and LLM-as-judge scoring against 50 labelled cases, plus Garak red-teaming for prompt injection and jailbreaks.</li>
+            </ul>
+
+            <p class="stack"><span>LangGraph</span><span>Azure OpenAI</span><span>ChromaDB</span><span>Cross-encoder</span><span>FastAPI</span><span>RAGAS</span><span>Garak</span><span>MCP</span></p>
+            <div class="case-links">
+              <a href="https://github.com/Omar-Alghannam/Etisalat-and" target="_blank" rel="noopener" class="link-arrow">Source on GitHub</a>
+            </div>
+          </div>
+
+          <div class="media" data-media>
+            <div class="media-bar">
+              <div class="media-tabs" role="tablist">
+                <button role="tab" aria-selected="true" data-tab="arch">Architecture</button>
+                <button role="tab" aria-selected="false" data-tab="ui">Interface</button>
+              </div>
+              <span class="media-path">rag/graph.py</span>
+            </div>
+            <div class="media-pane is-active" data-pane="arch">
+              <ol class="flow">
+                <li class="flow-io">User question · Arabic or English</li>
+                <li class="flow-node"><b>Query understanding</b><span>expansion · intent routing</span></li>
+                <li class="flow-loop">
+                  <ol>
+                    <li class="flow-node"><b>Retrieval</b><span>ChromaDB · cross-encoder rerank</span></li>
+                    <li class="flow-node"><b>Generation</b><span>Azure OpenAI</span></li>
+                    <li class="flow-node flow-accent"><b>Validation</b><span>grounded in sources?</span></li>
+                  </ol>
+                  <span class="flow-loop-label">retry if not grounded</span>
+                </li>
+                <li class="flow-io">Answer with citations · FastAPI · web · MCP</li>
+              </ol>
+            </div>
+            <div class="media-pane" data-pane="ui">
+              <div class="gallery" data-gallery>
+                <img src="assets/img/rag-1.webp" alt="Bilingual assistant chat interface" loading="lazy" />
+                <img src="assets/img/rag-2.webp" alt="Assistant embedded in the plans page" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ===== B. Churn ===== -->
+        <article class="case reveal" id="case-churn">
+          <div class="case-text">
+            <div class="case-meta"><span class="case-no">B</span><span>e&amp; Egypt · team project</span><span>2026</span><span>Predictive ML · Full-stack</span></div>
+            <h3>B2B Churn Intelligence &amp; Retention Platform</h3>
+            <p class="case-problem">A churn score on its own doesn't retain anyone. Account teams need to know <em>why</em> an account is at risk, which accounts to call first, and what to say once they're on the call.</p>
+            <p class="case-overview">An XGBoost churn model served through FastAPI, with SHAP attributions attached to every score. It powers executive revenue-at-risk dashboards and a React retention portal where frontline agents work a prioritised call queue with an AI copilot alongside.</p>
+
+            <h4>Key engineering decisions</h4>
+            <ul class="decisions">
+              <li><b>Explanations ship with the score.</b> SHAP drivers are returned per prediction, so the reason for the risk is visible where the decision gets made.</li>
+              <li><b>Role-based by design.</b> RBAC separates executive, squad and agent views; call queues re-order dynamically with live quota tracking.</li>
+              <li><b>Copilot in the call.</b> A GenAI assistant generates context-aware retention talking points while the agent is on the line.</li>
+            </ul>
+
+            <p class="stack"><span>Python</span><span>FastAPI</span><span>XGBoost</span><span>SHAP</span><span>React</span><span>PostgreSQL</span></p>
+            <div class="case-links">
+              <a href="https://github.com/Omar-Alghannam/Churn-platform" target="_blank" rel="noopener" class="link-arrow">Source on GitHub</a>
+            </div>
+          </div>
+
+          <div class="media" data-media>
+            <div class="media-bar">
+              <div class="media-tabs" role="tablist">
+                <button role="tab" aria-selected="true" data-tab="ui">Interface</button>
+                <button role="tab" aria-selected="false" data-tab="arch">Architecture</button>
+              </div>
+              <span class="media-path">churn/portal</span>
+            </div>
+            <div class="media-pane is-active" data-pane="ui">
+              <div class="gallery" data-gallery>
+                <img src="assets/img/churn-1.webp" alt="Executive churn analytics dashboard" loading="lazy" />
+                <img src="assets/img/churn-2.webp" alt="Agent call queue with AI assistant" loading="lazy" />
+                <img src="assets/img/churn-3.webp" alt="Retention squad management view" loading="lazy" />
+              </div>
+            </div>
+            <div class="media-pane" data-pane="arch">
+              <ol class="flow">
+                <li class="flow-io">Customer &amp; contract data</li>
+                <li class="flow-node"><b>Churn prediction</b><span>XGBoost</span></li>
+                <li class="flow-node flow-accent"><b>Explainability</b><span>SHAP drivers per account</span></li>
+                <li class="flow-node"><b>Risk API</b><span>FastAPI · role-based access</span></li>
+                <li class="flow-split">
+                  <div class="flow-node"><b>Executive dashboards</b><span>revenue at risk</span></div>
+                  <div class="flow-node"><b>Retention portal</b><span>call queues · AI copilot</span></div>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </article>
+
+        <!-- ===== C. Road accidents ===== -->
+        <article class="case reveal" id="case-road">
+          <div class="case-text">
+            <div class="case-meta"><span class="case-no">C</span><span>DEPI graduation project</span><span>2026</span><span>Data engineering · ML</span></div>
+            <h3>UK Road Accident Analytics Platform</h3>
+            <p class="case-problem">Half a million historical accident records are only useful once they're cleaned, modelled and queryable — and a severity model is only useful if something can call it.</p>
+            <p class="case-overview">Airflow DAGs ingest and clean the records into a PostgreSQL warehouse. A FastAPI service serves analytics and Random Forest severity predictions to a React dashboard with map, explorer and prediction views. Every service runs in Docker and is deployed on Azure.</p>
+
+            <dl class="metrics">
+              <div><dt>Records</dt><dd>500K+</dd><span>historical accidents</span></div>
+              <div><dt>Orchestration</dt><dd>Airflow</dd><span>scheduled ETL DAGs</span></div>
+              <div><dt>Deploy</dt><dd>Azure</dd><span>full stack in cloud</span></div>
+            </dl>
+
+            <h4>Key engineering decisions</h4>
+            <ul class="decisions">
+              <li><b>Orchestrated, not scripted.</b> Ingestion runs as Airflow DAGs — scheduled, retryable and observable instead of a one-off notebook.</li>
+              <li><b>Warehouse first.</b> Dashboards and the model both read from modelled PostgreSQL tables, never from raw files.</li>
+              <li><b>Containerised end to end.</b> The whole microservice stack runs in Docker, so the cloud deployment on Azure matches what runs locally.</li>
+            </ul>
+
+            <p class="stack"><span>Airflow</span><span>PostgreSQL</span><span>FastAPI</span><span>scikit-learn</span><span>React</span><span>Docker</span><span>Azure</span></p>
+            <div class="case-links">
+              <a href="https://github.com/Omar-Alghannam/Road_Accidents" target="_blank" rel="noopener" class="link-arrow">Source on GitHub</a>
+            </div>
+          </div>
+
+          <div class="media" data-media>
+            <div class="media-bar">
+              <div class="media-tabs" role="tablist">
+                <button role="tab" aria-selected="true" data-tab="ui">Interface</button>
+                <button role="tab" aria-selected="false" data-tab="arch">Architecture</button>
+              </div>
+              <span class="media-path">stats19/dashboard</span>
+            </div>
+            <div class="media-pane is-active" data-pane="ui">
+              <div class="gallery" data-gallery>
+                <img src="assets/img/road-1.webp" alt="Overview dashboard of UK road accident statistics" loading="lazy" />
+                <img src="assets/img/road-2.webp" alt="Map of accident locations by severity" loading="lazy" />
+                <img src="assets/img/road-3.webp" alt="Severity prediction form and output" loading="lazy" />
+              </div>
+            </div>
+            <div class="media-pane" data-pane="arch">
+              <ol class="flow">
+                <li class="flow-io">500K+ raw accident records</li>
+                <li class="flow-node"><b>ETL pipeline</b><span>Apache Airflow</span></li>
+                <li class="flow-node"><b>Data warehouse</b><span>PostgreSQL</span></li>
+                <li class="flow-split">
+                  <div class="flow-node"><b>Analytics API</b><span>FastAPI</span></div>
+                  <div class="flow-node flow-accent"><b>Severity model</b><span>scikit-learn</span></div>
+                </li>
+                <li class="flow-node"><b>Dashboard</b><span>React · maps · predictions</span></li>
+                <li class="flow-io">Containerised with Docker · deployed on Azure</li>
+              </ol>
+            </div>
+          </div>
+        </article>
+
+        <!-- ===== D. Fine-tuning ===== -->
+        <article class="case reveal" id="case-ft">
+          <div class="case-text">
+            <div class="case-meta"><span class="case-no">D</span><span>Freelance · Upwork</span><span>2026</span><span>LLM training · Inference</span></div>
+            <h3>LLM Fine-Tuning Pipeline</h3>
+            <p class="case-problem">A customer-support client needed Gemma-4 (27B) adapted to their domain — including how it reasons — and served fast enough to run in production.</p>
+            <p class="case-overview">An end-to-end PEFT pipeline: data preparation, LoRA training with PyTorch and HuggingFace, custom loss masking for reasoning traces, adapter merging, NVFP4 calibration with NVIDIA ModelOpt, and serving on vLLM.</p>
+
+            <dl class="metrics">
+              <div><dt>Base model</dt><dd>27B</dd><span>Gemma-4</span></div>
+              <div><dt>Method</dt><dd>LoRA</dd><span>HuggingFace PEFT</span></div>
+              <div><dt>Precision</dt><dd>NVFP4</dd><span>for vLLM serving</span></div>
+            </dl>
+
+            <h4>Key engineering decisions</h4>
+            <ul class="decisions">
+              <li><b>Supervise the reasoning, deliberately.</b> Custom loss masking treats <code>&lt;think&gt;</code> traces and final answers separately, so each can be trained on its own terms.</li>
+              <li><b>Merge before you quantize.</b> LoRA weights are folded into the base model, so calibration and serving work on a single artifact.</li>
+              <li><b>Optimise for the serving path.</b> NVFP4 post-training calibration via ModelOpt targets fast, memory-efficient inference in vLLM.</li>
+            </ul>
+
+            <p class="stack"><span>PyTorch</span><span>HuggingFace PEFT</span><span>LoRA</span><span>Gemma</span><span>NVIDIA ModelOpt</span><span>vLLM</span></p>
+            <div class="case-links">
+              <span class="nda">Client code under NDA — architecture shown instead</span>
+            </div>
+          </div>
+
+          <div class="media" data-media>
+            <div class="media-bar">
+              <div class="media-tabs" role="tablist">
+                <button role="tab" aria-selected="true" data-tab="arch">Architecture</button>
+              </div>
+              <span class="media-path">finetune/pipeline</span>
+            </div>
+            <div class="media-pane is-active" data-pane="arch">
+              <ol class="flow">
+                <li class="flow-io">Customer-support conversations</li>
+                <li class="flow-node flow-accent"><b>Data prep &amp; loss masking</b><span>reasoning vs answer</span></li>
+                <li class="flow-node"><b>LoRA fine-tuning</b><span>PyTorch · PEFT · Gemma-4 27B</span></li>
+                <li class="flow-node"><b>Merge &amp; quantize</b><span>NVFP4 · ModelOpt</span></li>
+                <li class="flow-node"><b>Serving</b><span>vLLM</span></li>
+              </ol>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ OTHER PROJECTS ============ -->
+    <section class="section section-tight" id="more">
+      <div class="wrap">
+        <header class="section-head section-head-row reveal">
+          <div>
+            <p class="kicker">02 — More projects</p>
+            <h2>Smaller builds</h2>
+          </div>
+          <a href="https://github.com/Omar-Alghannam" target="_blank" rel="noopener" class="link-arrow">All repositories</a>
+        </header>
+
+        <div class="minis">
+          <a class="mini reveal" href="https://github.com/Omar-Alghannam/CineMatch" target="_blank" rel="noopener">
+            <div class="mini-img"><img src="assets/img/cinematch.webp" alt="CineMatch movie discovery interface" loading="lazy" /></div>
+            <div class="mini-body">
+              <h3>CineMatch AI</h3>
+              <p>Hybrid recommender: TF-IDF and SBERT candidate retrieval, ranked by SVD collaborative filtering and a PyTorch neural model. Evaluated with NDCG@10 and Precision@10.</p>
+              <p class="stack stack-sm"><span>FastAPI</span><span>PyTorch</span><span>SBERT</span></p>
+            </div>
+          </a>
+          <a class="mini reveal" href="https://github.com/Omar-Alghannam/Football_Search_Engine" target="_blank" rel="noopener">
+            <div class="mini-img"><img src="assets/img/football.webp" alt="Football search engine results with query expansion" loading="lazy" /></div>
+            <div class="mini-body">
+              <h3>Football Search Engine</h3>
+              <p>Information retrieval engine comparing TF-IDF, semantic, Word2Vec and hybrid ranking, with LLM query expansion and P/R, MAP and nDCG evaluation.</p>
+              <p class="stack stack-sm"><span>Python</span><span>DuckDB</span><span>Ollama</span><span>Streamlit</span></p>
+            </div>
+          </a>
+          <a class="mini reveal" href="https://github.com/Omar-Alghannam/Mowasla" target="_blank" rel="noopener">
+            <div class="mini-img"><img src="assets/img/mowasla.webp" alt="Mowasla ride-hailing landing page" loading="lazy" /></div>
+            <div class="mini-body">
+              <h3>Mowasla</h3>
+              <p>Ride-hailing backend with a relational model for passengers, drivers, vehicles, rides and payments — fare estimation, driver earnings and an admin panel.</p>
+              <p class="stack stack-sm"><span>C#</span><span>SQL Server</span><span>ADO.NET</span></p>
+            </div>
+          </a>
+          <a class="mini reveal" href="https://github.com/Omar-Alghannam/Premier-League-Analytics-Dashboard" target="_blank" rel="noopener">
+            <div class="mini-img"><img src="assets/img/premier-league.webp" alt="Premier League analytics dashboard" loading="lazy" /></div>
+            <div class="mini-body">
+              <h3>Premier League Analytics</h3>
+              <p>Interactive 2023–24 season dashboard covering goals, squad value, wage efficiency and club ROI, with dynamic filters.</p>
+              <p class="stack stack-sm"><span>SQL</span><span>AmCharts 5</span></p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">03 — Experience</p>
+          <h2>Where I've worked</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="job reveal">
+            <div class="job-when">Aug – Sep 2026<span>Hybrid</span></div>
+            <div class="job-body">
+              <h3>AI/ML Intern <span>· e&amp; Egypt</span></h3>
+              <p class="job-team">Advanced AI &amp; Data Analytics</p>
+              <ul>
+                <li>Designed and built a bilingual agentic RAG assistant on LangGraph — a 7-node self-correcting graph with two-stage retrieval and automated answer validation.</li>
+                <li>Built its evaluation harness: RAGAS, LLM-as-judge scoring against 50 ground-truth cases, and Garak red-teaming for injection and jailbreak resistance.</li>
+                <li>Co-engineered a B2B churn platform (XGBoost + SHAP behind FastAPI) and architected its React retention portal with RBAC, dynamic call queues and an in-call GenAI copilot.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="job reveal">
+            <div class="job-when">Jun 2026<span>Remote · contract</span></div>
+            <div class="job-body">
+              <h3>AI/ML Engineer, LLM Fine-Tuning <span>· Upwork</span></h3>
+              <p class="job-team">Freelance client project</p>
+              <ul>
+                <li>Delivered an end-to-end fine-tuning pipeline for Gemma-4 (27B) with PyTorch, PEFT and LoRA for customer-support automation.</li>
+                <li>Implemented custom loss masking to supervise <code>&lt;think&gt;</code> reasoning separately from final answers.</li>
+                <li>Merged LoRA weights and calibrated to NVFP4 with NVIDIA ModelOpt for fast vLLM inference.</li>
+              </ul>
+            </div>
+          </li>
+          <li class="timeline-sep reveal">Training</li>
+          <li class="job job-training reveal">
+            <div class="job-when">Dec 2025 – Jul 2026<span>Remote</span></div>
+            <div class="job-body">
+              <h3>Microsoft Data Engineer Track <span>· DEPI</span></h3>
+              <p class="job-team">Training program · Digital Egypt Pioneers Initiative</p>
+              <ul>
+                <li>Hands-on data engineering on Azure: Data Factory pipelines, Synapse Analytics and Databricks.</li>
+                <li>Graduation project: the UK Road Accident Analytics Platform — Airflow ETL into PostgreSQL, FastAPI and ML serving, Docker, deployed on Azure.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ EXPERTISE ============ -->
+    <section class="section" id="expertise">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="kicker">04 — Technical expertise</p>
+          <h2>The toolkit, by layer</h2>
+        </header>
+
+        <div class="skills">
+          <div class="skill reveal">
+            <h3>LLMs &amp; Agents</h3>
+            <p>LangGraph, LangChain, Azure OpenAI, agentic workflows, MCP, prompt &amp; tool design</p>
+          </div>
+          <div class="skill reveal">
+            <h3>Training &amp; Inference</h3>
+            <p>PyTorch, HuggingFace Transformers &amp; PEFT, LoRA, vLLM, NVIDIA ModelOpt, quantization</p>
+          </div>
+          <div class="skill reveal">
+            <h3>Retrieval &amp; Search</h3>
+            <p>ChromaDB, SBERT embeddings, cross-encoder reranking, TF-IDF &amp; hybrid ranking, query expansion</p>
+          </div>
+          <div class="skill reveal">
+            <h3>ML &amp; Evaluation</h3>
+            <p>scikit-learn, XGBoost, SHAP, recommender systems, RAGAS, LLM-as-judge, Garak, IR metrics</p>
+          </div>
+          <div class="skill reveal">
+            <h3>Data Engineering</h3>
+            <p>Apache Airflow, PostgreSQL, SQL Server, Azure Data Factory, Synapse, Databricks, pandas, DuckDB</p>
+          </div>
+          <div class="skill reveal">
+            <h3>Backend &amp; Delivery</h3>
+            <p>Python, FastAPI, REST APIs, Docker, Azure, React, TypeScript, Git</p>
+          </div>
+        </div>
+
+        <div class="edu reveal">
+          <div>
+            <p class="kicker kicker-sm">Education</p>
+            <p class="edu-main">B.Sc. Data Science &amp; Artificial Intelligence — Zewail City of Science and Technology</p>
+            <p class="edu-sub">2024 – 2028 (expected)</p>
+          </div>
+          <div>
+            <p class="kicker kicker-sm">Recognition</p>
+            <p class="edu-main">20th Undergraduate Research Forum, Nile University</p>
+            <p class="edu-sub">Presented: Cleaning System Robot · 2025</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="wrap contact-inner reveal">
+        <p class="kicker">05 — Contact</p>
+        <h2>Building something that has to work in production?</h2>
+        <p class="section-sub">I'm open to AI/ML and data engineering roles and selected freelance work. The fastest way to reach me is email.</p>
+        <a href="mailto:oa5429946@gmail.com" class="contact-mail">oa5429946@gmail.com</a>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/omar-amr-56270232a" target="_blank" rel="noopener" class="link-arrow">LinkedIn</a>
+          <a href="https://github.com/Omar-Alghannam" target="_blank" rel="noopener" class="link-arrow">GitHub</a>
+          <a href="https://www.upwork.com/freelancers/~01b26a0a1676bddb9d" target="_blank" rel="noopener" class="link-arrow">Upwork</a>
+          <a href="Omar_Alghannam_CV.pdf" target="_blank" rel="noopener" class="link-arrow">Résumé (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Omar Alghannam</span>
+      <span>Giza, Egypt</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
